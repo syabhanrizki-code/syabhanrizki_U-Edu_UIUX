@@ -8,21 +8,21 @@ export const OnboardingScreen: React.FC<{ step: 1 | 2 | 3 }> = ({ step }) => {
   const { navigate } = useApp();
   const slides = {
     1: {
-      img: '/assets/pose-sapa.png',
+      img: './assets/pose-sapa.png',
       title: 'Satu Aplikasi untuk Perjalanan Kuliahmu',
       desc: 'Kelola jadwal kuliah, KRS, presensi QR, hingga perkembangan nilai semester langsung dari genggamanmu di UIKA Bogor.',
       next: 'UI-OB-02' as ScreenId,
       cta: 'Lanjut',
     },
     2: {
-      img: '/assets/pose-belajar.png',
+      img: './assets/pose-belajar.png',
       title: 'Fokus Belajar, Administrasi Lebih Tenang',
       desc: 'Pantau agenda perkuliahan dan pengingat administrasi lebih awal, lengkap dengan layanan bantuan kampus secara online.',
       next: 'UI-OB-03' as ScreenId,
       cta: 'Lanjut',
     },
     3: {
-      img: '/assets/pose-sukses.png',
+      img: './assets/pose-sukses.png',
       title: 'Siap Hadapi Ujian dengan Lebih Lancar',
       desc: 'Akses jadwal dan Kartu Ujian Digital secara praktis kapan saja, bahkan saat offline, agar kamu fokus meraih hasil terbaik.',
       next: 'UI-01' as ScreenId,
@@ -108,7 +108,7 @@ export const LoginScreen: React.FC = () => {
         <div>
           <div className="flex justify-center mb-6">
             <img
-              src="/assets/brand-logo-horizontal.png"
+              src="./assets/brand-logo-horizontal.png"
               alt="U-Edu Aplikasi Akademik UIKA"
               className="h-[68px] object-contain"
             />
@@ -219,7 +219,7 @@ export const SplashScreen: React.FC = () => {
       <div className="flex-1 flex flex-col items-center justify-center px-6 text-center">
         <div className="w-[144px] h-[144px] rounded-full bg-white border-4 border-[#E6F4ED] shadow-sm flex items-center justify-center p-2 mb-5">
           <img
-            src="/assets/mascot-head.jpg"
+            src="./assets/mascot-head.jpg"
             alt="Maskot Rusa UIKA"
             className="w-full h-full object-contain rounded-full"
           />

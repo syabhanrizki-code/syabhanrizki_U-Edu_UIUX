@@ -192,7 +192,7 @@ export const AdminVerifyScreen: React.FC = () => {
 
       <PhoneModal open={modal === 'ktm'} title="Berkas Mahasiswa (KTM / KTP)" onClose={() => setModal(null)}>
         <div className="p-4 rounded-xl bg-[#0F7A4A] text-white flex items-center gap-3">
-          <img src="/assets/profile-avatar-v3.png" alt="KTM" className="w-12 h-14 rounded-lg object-cover border border-white" />
+          <img src="./assets/profile-avatar-v3.png" alt="KTM" className="w-12 h-14 rounded-lg object-cover border border-white" />
           <div>
             <div className="font-display font-bold text-[14px]">Ahmad Fauzi</div>
             <div className="text-[11px] text-[#D1FAE5]">231106041022 • Teknik Informatika</div>

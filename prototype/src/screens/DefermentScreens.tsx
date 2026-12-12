@@ -490,7 +490,7 @@ export const DefermentStep3Screen: React.FC = () => {
         <div className="p-4 rounded-xl bg-[#0F7A4A] text-white space-y-2.5">
           <div className="text-[10.5px] font-bold tracking-wider text-[#D1FAE5]">KARTU TANDA MAHASISWA — UIKA BOGOR</div>
           <div className="flex items-center gap-3">
-            <img src="/assets/profile-avatar-v3.png" alt="KTM" className="w-12 h-14 rounded-lg object-cover border border-white bg-[#E6F4ED]" />
+            <img src="./assets/profile-avatar-v3.png" alt="KTM" className="w-12 h-14 rounded-lg object-cover border border-white bg-[#E6F4ED]" />
             <div>
               <div className="font-display font-bold text-[14px]">Ahmad Fauzi</div>
               <div className="text-[11px] text-[#D1FAE5]">NIM: 231106041022</div>

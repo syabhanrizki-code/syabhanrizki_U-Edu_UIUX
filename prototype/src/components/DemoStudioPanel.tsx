@@ -118,7 +118,7 @@ export const DemoStudioPanel: React.FC = () => {
     <aside className="w-full max-w-[380px] bg-white border border-[#E5E7EB] rounded-3xl p-5 shadow-[0_12px_36px_rgba(15,23,42,0.06)] flex flex-col gap-4">
       <div className="flex items-center justify-between gap-3 pb-3 border-b border-[#F1F5F9]">
         <div className="flex items-center gap-3">
-          <img src="/assets/app-icon-v3.png" alt="U-Edu" className="w-10 h-10 rounded-xl object-cover shadow-sm" />
+          <img src="./assets/app-icon-v3.png" alt="U-Edu" className="w-10 h-10 rounded-xl object-cover shadow-sm" />
           <div>
             <h1 className="font-display font-bold text-[15px] text-[#0A5433] leading-tight">U-Edu Demo Studio</h1>
             <p className="text-[11px] text-[#6B7280]">Simulasi 3 Peran &amp; 44 Layar Interaktif</p>

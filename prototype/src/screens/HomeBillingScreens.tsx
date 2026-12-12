@@ -213,7 +213,7 @@ export const HomeScreen: React.FC = () => {
             className="flex items-center gap-3 text-left cursor-pointer"
           >
             <img
-              src="/assets/profile-avatar-v3.png"
+              src="./assets/profile-avatar-v3.png"
               alt="Ahmad Fauzi"
               className="w-11 h-11 rounded-full object-cover border-2 border-white bg-[#E6F4ED]"
             />

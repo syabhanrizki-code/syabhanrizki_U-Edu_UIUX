@@ -296,7 +296,7 @@ export const StudentIdCardScreen: React.FC = () => {
           </div>
           <div className="flex items-center gap-3">
             <img
-              src="/assets/profile-avatar-v3.png"
+              src="./assets/profile-avatar-v3.png"
               alt="Ahmad Fauzi"
               className="w-[54px] h-[62px] rounded-xl object-cover border-[1.5px] border-white bg-[#E6F4ED]"
             />
@@ -384,7 +384,7 @@ export const ProfileScreen: React.FC = () => {
       <div className="flex-1 overflow-y-auto phone-scroll p-4 space-y-2.5">
         <div className="p-3.5 rounded-2xl bg-white border border-[#E5E7EB] flex items-center gap-3">
           <img
-            src="/assets/profile-avatar-v3.png"
+            src="./assets/profile-avatar-v3.png"
             alt="Ahmad Fauzi"
             className="w-14 h-14 rounded-full object-cover border-[1.5px] border-[#0F7A4A] bg-[#E6F4ED]"
           />
@@ -546,7 +546,7 @@ export const AboutAppScreen: React.FC = () => {
       <BackHeader title="Tentang Aplikasi" fallback="UI-16" />
       <div className="flex-1 overflow-y-auto phone-scroll p-4 space-y-3">
         <div className="p-4 rounded-2xl bg-white border border-[#E5E7EB] flex flex-col items-center text-center space-y-1.5">
-          <img src="/assets/app-icon-v3.png" alt="U-Edu" className="w-16 h-16 rounded-2xl object-cover shadow-sm" />
+          <img src="./assets/app-icon-v3.png" alt="U-Edu" className="w-16 h-16 rounded-2xl object-cover shadow-sm" />
           <div className="font-display font-bold text-[18px] text-[#0A5433]">U-Edu</div>
           <div className="text-[11.5px] text-[#4B5563]">Aplikasi Akademik &amp; Layanan Ujian UIKA Bogor</div>
           <span className="px-2.5 py-0.5 rounded-full bg-[#E6F4ED] text-[#0F7A4A] text-[10.5px] font-bold">Versi 1.0.0</span>

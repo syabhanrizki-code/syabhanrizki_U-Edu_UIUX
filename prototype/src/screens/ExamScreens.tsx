@@ -145,7 +145,7 @@ export const DigitalExamCardScreen: React.FC = () => {
 
           <div className="p-4 flex items-center gap-3 border-b border-dashed border-[#D1D5DB]">
             <img
-              src="/assets/profile-avatar-v3.png"
+              src="./assets/profile-avatar-v3.png"
               alt="Ahmad Fauzi"
               className="w-[58px] h-[66px] rounded-xl object-cover border border-[#A7D7BE] bg-[#E6F4ED] shrink-0"
             />
@@ -196,7 +196,7 @@ export const ExamCardPdfPreviewScreen: React.FC = () => {
 
           <div className="flex items-center gap-2.5">
             <img
-              src="/assets/profile-avatar-v3.png"
+              src="./assets/profile-avatar-v3.png"
               alt="Ahmad Fauzi"
               className="w-12 h-14 rounded-lg object-cover border border-[#A7D7BE] shrink-0"
             />
